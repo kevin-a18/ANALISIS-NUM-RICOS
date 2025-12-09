@@ -1,0 +1,15 @@
+<h2>Euler</h2>
+<form method="post">
+P0: <input name="p0"><br>
+r: <input name="r"><br>
+h: <input name="h"><br>
+Tiempo: <input name="tiempo"><br>
+<button>Calcular</button>
+</form>
+{% if datos %}
+<ul>
+{% for t,p in datos %}
+<li>{{t}} : {{p}}</li>
+{% endfor %}
+</ul>
+{% endif %}
